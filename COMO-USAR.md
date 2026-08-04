@@ -4,7 +4,9 @@ Protótipo v1 de PWA (Progressive Web App) de transcrição de voz para texto.
 
 ## O que tem aqui
 
-- `index.html` — o app em si (interface + lógica)
+- `index.html` — marcação/estrutura do app
+- `style.css` — estilos
+- `app.js` — lógica (reconhecimento de voz, TTS, ajustes, compartilhamento)
 - `manifest.json` — metadados do PWA (permite instalar na tela inicial)
 - `sw.js` — service worker que faz a interface funcionar offline
 - `icon.svg` — ícone do app
@@ -37,7 +39,7 @@ O celular precisa acessar via HTTPS. Três opções gratuitas:
 
 1. Crie uma conta em github.com (se ainda não tem)
 2. Crie um repositório público novo, por exemplo `transcricao`
-3. Faça upload dos 4 arquivos (index.html, manifest.json, sw.js, icon.svg)
+3. Faça upload dos arquivos (index.html, style.css, app.js, manifest.json, sw.js, icon.svg)
 4. Vá em Settings → Pages → Source: "Deploy from branch" → main → / (root) → Save
 5. Em ~1 minuto o site fica em `https://SEU-USUARIO.github.io/transcricao/`
 
@@ -82,7 +84,6 @@ O histórico fica na tela em formato de chat, fácil de acompanhar.
 
 - Transcrição em tempo real (texto provisório em cinza claro, finalizado em branco)
 - **Resposta por texto com leitura em voz alta** (text-to-speech) para o ouvinte
-- **Frases rápidas** pré-prontas ("Sim", "Não", "Pode repetir?" etc.) para resposta veloz
 - **Pausa automática** do microfone quando o app está falando (evita capturar a própria voz sintética)
 - 8 idiomas para reconhecimento (padrão pt-BR)
 - Seleção de voz para leitura em voz alta (vozes do sistema)
@@ -111,4 +112,4 @@ O histórico fica na tela em formato de chat, fácil de acompanhar.
 - Compartilhamento direto (Web Share API)
 - Modo claro/escuro
 - Destaque visual de palavras-chave
-- Tradução automática em tempo real
+- Tradução automática em tempo reale

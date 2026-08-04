@@ -3,10 +3,12 @@
 // no iOS/Safari e normalmente também no Chrome. A versão 100% offline virá
 // na v2 com Whisper/Transformers.js.
 
-const CACHE = 'transcricao-v1';
+const CACHE = 'transcricao-v2';
 const ASSETS = [
   './',
   './index.html',
+  './style.css',
+  './app.js',
   './manifest.json',
   './icon.svg'
 ];
